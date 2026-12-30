@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these notes or tools in research, please cite them as below."
+type: software
+title: "WHOOP 4.0 optical channels: notes, protocol documentation and tools"
+version: 0.1.0
+date-released: 2026-12-30
+authors:
+  - name: "Ziva Lab z.s."
+license: MIT
+repository-code: "https://github.com/ZivaLab/whoop4-optical-notes"
+url: "https://github.com/ZivaLab/whoop4-optical-notes"
+abstract: >-
+  Independent notes, protocol documentation and Python tools on how the red and infrared
+  light channels of one WHOOP 4.0 strap can be switched on and read over Bluetooth Low Energy,
+  with the frame layout, the channel map found by toggling, measurements and negative results.
+  The repository contains no firmware, no decompiled vendor code and no recordings of people.
+keywords:
+  - photoplethysmography
+  - wearable sensors
+  - Bluetooth Low Energy
+  - protocol documentation
+  - reverse engineering
